@@ -1,0 +1,30 @@
+public class Thermostat extends Device {
+
+    private int targetTemperature;
+    public Thermostat(String name)
+    {
+        super(name);
+        this.targetTemperature=22;
+    }
+    public void setTargetTemperature(int value)
+    {
+        if(value>=16&&value<=30)
+            this.targetTemperature=value;
+
+    }
+    @Override
+    public void operate() {
+        System.out.println(getName() + " is regulating temperature to " + targetTemperature);
+    }
+
+    @Override
+    public String toString() {
+        return super.toString() + " | targetTemperature: " + targetTemperature;
+    }
+
+
+
+
+
+
+}
